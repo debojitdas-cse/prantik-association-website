@@ -10,7 +10,7 @@ import {
 } from 'firebase/app-check'
 
 const firebaseConfig = {
-  apiKey: "AIzaSyC5X4ahrRxHeNUxsSLMY0X7hMSM5kuVAGI",
+  apiKey: "AIzaSyD5VJkbxOBJ0d0DDMHHHyCENnzTFFCMUW0",
   authDomain: "prantik-association.firebaseapp.com",
   projectId: "prantik-association",
   storageBucket: "prantik-association.firebasestorage.app",
