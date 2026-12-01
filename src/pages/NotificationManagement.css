@@ -1,0 +1,450 @@
+
+.notification-admin {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  color: #254535;
+}
+
+.notification-admin-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 25px;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #e8f3e9, #f8f7ed);
+}
+
+.notification-admin-eyebrow {
+  color: #548064;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.notification-admin-heading h2 {
+  margin: 8px 0;
+  color: #214632;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.notification-admin-heading p,
+.notification-admin-panel-heading p {
+  margin: 0;
+  color: #7b8b80;
+  font-size: 13px;
+}
+
+.notification-admin-heading-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 17px;
+  color: #276344;
+  background: #ffffff;
+}
+
+.notification-admin-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.notification-admin-stat {
+  padding: 20px;
+  border: 1px solid #e8eee9;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.notification-admin-stat span {
+  display: block;
+  color: #78877d;
+  font-size: 13px;
+}
+
+.notification-admin-stat strong {
+  display: block;
+  margin-top: 9px;
+  color: #254535;
+  font-size: 27px;
+}
+
+.notification-admin-panel {
+  padding: 24px;
+  border: 1px solid #e8eee9;
+  border-radius: 17px;
+  background: #ffffff;
+  box-shadow: 0 7px 25px rgba(27, 65, 45, 0.035);
+}
+
+.notification-admin-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.notification-admin-panel-heading h3 {
+  margin: 0 0 7px;
+  color: #254535;
+  font-size: 19px;
+}
+
+.notification-admin-field {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.notification-admin-field > span {
+  display: block;
+  margin-bottom: 8px;
+  color: #365642;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.notification-admin-field input,
+.notification-admin-field textarea,
+.notification-admin-field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #dce5de;
+  border-radius: 9px;
+  outline: none;
+  background: #ffffff;
+  color: #254535;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.notification-admin-field input:focus,
+.notification-admin-field textarea:focus,
+.notification-admin-field select:focus {
+  border-color: #548064;
+  box-shadow: 0 0 0 3px rgba(84, 128, 100, 0.12);
+}
+
+.notification-admin-field textarea {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.notification-admin-field small {
+  display: block;
+  margin-top: 6px;
+  color: #89958d;
+  font-size: 11px;
+  text-align: right;
+}
+
+.notification-admin-publish {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+.notification-admin-publish input {
+  width: 17px;
+  height: 17px;
+  margin-top: 3px;
+  accent-color: #276344;
+}
+
+.notification-admin-publish strong,
+.notification-admin-publish small {
+  display: block;
+}
+
+.notification-admin-publish strong {
+  color: #365642;
+  font-size: 14px;
+}
+
+.notification-admin-publish small {
+  margin-top: 4px;
+  color: #7b8b80;
+  font-size: 12px;
+}
+
+.notification-admin-form-actions,
+.notification-admin-item-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.notification-admin-save,
+.notification-admin-cancel,
+.notification-admin-item-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.notification-admin-save {
+  color: #ffffff;
+  background: #276344;
+}
+
+.notification-admin-cancel {
+  color: #53645a;
+  background: #edf1ed;
+}
+
+.notification-admin-save:hover,
+.notification-admin-cancel:hover,
+.notification-admin-item-actions button:hover {
+  transform: translateY(-2px);
+}
+
+.notification-admin-save:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.notification-admin-count {
+  padding: 7px 12px;
+  border-radius: 20px;
+  color: #315d43;
+  background: #eaf2ec;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.notification-admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.notification-admin-item {
+  display: flex;
+  gap: 15px;
+  padding: 19px;
+  border: 1px solid #e9eee9;
+  border-radius: 13px;
+  background: #fff;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.notification-admin-item:hover {
+  border-color: #b9d0bf;
+  transform: translateY(-2px);
+}
+
+.notification-admin-item-icon {
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  color: #276344;
+  background: #eaf3ec;
+}
+
+.notification-admin-item-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.notification-admin-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.notification-admin-item-top h4 {
+  margin: 0;
+  color: #254535;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.notification-admin-type {
+  padding: 5px 9px;
+  border-radius: 20px;
+  color: #45634e;
+  background: #edf3ee;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.notification-admin-type.type-important {
+  color: #9a6b00;
+  background: #fff4d6;
+}
+
+.notification-admin-type.type-event {
+  color: #4169a8;
+  background: #eaf0fb;
+}
+
+.notification-admin-type.type-alert {
+  color: #c0392b;
+  background: #fde8e7;
+}
+
+.notification-admin-item-content > p {
+  margin: 10px 0;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.notification-admin-item-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-bottom: 13px;
+  color: #89958d;
+  font-size: 11px;
+}
+
+.notification-admin-item-meta > span:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.notification-admin-item-meta .published {
+  color: #218653;
+  font-weight: 800;
+}
+
+.notification-admin-item-meta .draft {
+  color: #9a6b00;
+  font-weight: 800;
+}
+
+.notification-admin-item-actions button {
+  padding: 8px 11px;
+  color: #315d43;
+  background: #eaf2ec;
+  font-size: 12px;
+}
+
+.notification-admin-item-actions button:nth-child(2) {
+  color: #8b690e;
+  background: #fff4d6;
+}
+
+.notification-admin-item-actions button.delete {
+  color: #c0392b;
+  background: #fde8e7;
+}
+
+.notification-admin-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 170px;
+  color: #849188;
+  text-align: center;
+}
+
+.notification-admin-empty h4 {
+  margin: 4px 0 0;
+  color: #365642;
+}
+
+.notification-admin-empty p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.notification-admin-message {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 15px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.notification-admin-message.error {
+  color: #a93226;
+  background: #fdecea;
+}
+
+.notification-admin-message.success {
+  color: #218653;
+  background: #e8f5ec;
+}
+
+@media (max-width: 650px) {
+  .notification-admin-heading {
+    padding: 19px;
+  }
+
+  .notification-admin-heading h2 {
+    font-size: 21px;
+  }
+
+  .notification-admin-stats {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .notification-admin-stat {
+    padding: 15px;
+  }
+
+  .notification-admin-stat strong {
+    font-size: 23px;
+  }
+
+  .notification-admin-panel {
+    padding: 17px;
+  }
+
+  .notification-admin-item {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .notification-admin-item-icon {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+  }
+
+  .notification-admin-item-actions button {
+    padding: 8px 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notification-admin *,
+  .notification-admin *::before,
+  .notification-admin *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
